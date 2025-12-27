@@ -1,0 +1,8 @@
+{
+  "name": "DATA ENGINE – QUANTUM",
+  "description": "Enterprise-grade real-time big data processing engine for high-frequency financial markets with developer-first tools and quantum-enhanced APIs.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
